@@ -26,6 +26,7 @@ This repository showcases my journey in frontend development through different l
 | 16 | [COFFEE](./COFFEE/) | Coffee website landing page | HTML, CSS |
 | 17 | [FURNITURE SWIPER](./FURNITURE%20SWIPER/) | Furniture website with interactive image slider | HTML, CSS, JavaScript|
 | 18 | [IPHONE](./IPHONE/) | IPHONE website landing page | HTML, CSS |
+| 19 | [GAMER](./GAMER/) | Gaming website landing page | HTML, CSS |
 
 ## 🖼️ Project Previews
 
@@ -118,6 +119,14 @@ This repository showcases my journey in frontend development through different l
         <img src="./IPHONE/preview/preview.png" width="250" alt="IPHONE Preview"></a>     
     </td>
     </tr>
+  <tr>
+  <td align="center" width="33%">
+    <b><a href="./GAMER/">GAMER</a></b><br><br>
+    <a href="./GAMER/">
+      <img src="./GAMER/preview/preview.png" width="250" alt="GAMER Preview">
+    </a>
+  </td>
+</tr>
 </table>
 
 ## 🛠️ Technologies Used
