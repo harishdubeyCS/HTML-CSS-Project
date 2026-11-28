@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --white-clr:#fff;
+    --bg-purple:#23212e;
+    --txt-purple:#908fa5;
+    --primary-purple:#9984ee;
+    --secondary-purple:#6f4ef4;
+}
+
+.product-container{
+    background: var(--bg-purple);
+    min-height: 100vh;
+    padding-inline:6rem ;
+    isolation: isolate;
+}
+
+.navbar{
+    height: 13vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navlist{
+    display: flex;
+    gap: 3rem;
+}
+
+.hero-section{
+    height: calc( 100vh - 13vh);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.image-container{
+    width: 40rem;
+    position: relative;
+}
+
+.image-container img{
+    max-width: 100%;
+    height: auto;
+}
+
+.line{
+    background: var(--white-clr);
+    width: 2.5rem;
+    height: .21rem;
+    margin: .35rem;
+    border-radius: 2rem;
+}
+
+.hamburger{
+    cursor: pointer;
+    display: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+
+.logo{
+    font-size: 1.5rem;
+    color: var(--primary-purple);
+    font-weight: 700;
+}
+
+.logo span{
+    color: white;
+}
+
+.links{
+    color: var(--txt-purple);
+}
+
+button{
+    background: linear-gradient(45deg ,var(--primary-purple), var(--secondary-purple));
+    border: none;
+    columns: var(--white-clr);
+    padding: .8rem 2rem;
+    border-radius: 5rem;
+    font-size: 1rem;
+}
+
+.content{
+    max-width: 550px;
+}
+
+.content h1{
+    font-size: 5rem;
+    background: linear-gradient(45deg ,var(--white-clr), var(--primary-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.content p{
+    color: var(--txt-purple);
+    font-size: 1rem;
+    margin: 1rem 0 2rem 0;
+    text-wrap: balance;
+}
+
+.image-container::before{
+    content: "";
+    background: var(--primary-purple);
+    width: 25rem;
+    aspect-ratio: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    filter: blur(100px);
+    z-index: -1;
+}
+
+.image-container::after{
+    content: "";
+    background: var(--primary-purple);
+    width: 20rem;
+    aspect-ratio: 1;
+    position: absolute;
+    right: 0;
+    top: -15%;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+
+
