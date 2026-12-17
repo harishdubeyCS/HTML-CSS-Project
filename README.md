@@ -27,6 +27,7 @@ This repository showcases my journey in frontend development through different l
 | 17 | [FURNITURE SWIPER](./FURNITURE%20SWIPER/) | Furniture website with interactive image slider | HTML, CSS, JavaScript|
 | 18 | [IPHONE](./IPHONE/) | IPHONE website landing page | HTML, CSS |
 | 19 | [GAMER](./GAMER/) | Gaming website landing page | HTML, CSS |
+| 20 | [PORTFOLIO 2](./PORTFOLIO%202/) | Personal portfolio website | HTML, CSS, JavaScript |
 
 ## 🖼️ Project Previews
 
@@ -124,6 +125,12 @@ This repository showcases my journey in frontend development through different l
     <b><a href="./GAMER/">GAMER</a></b><br><br>
     <a href="./GAMER/">
       <img src="./GAMER/preview/preview.png" width="250" alt="GAMER Preview">
+    </a>
+  </td>
+  <td align="center" width="33%">
+    <b><a href="./PORTFOLIO%202/">PORTFOLIO 2</a></b><br><br>
+    <a href="./PORTFOLIO%202/">
+      <img src="./PORTFOLIO%202/preview/preview.png" width="250" alt="Portfolio 2 Preview">
     </a>
   </td>
 </tr>
