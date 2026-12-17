@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allison&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* font-family: "Bricolage Grotesque", sans-serif; */
+    /* font-family: "Allison", cursive; */
+    /* font-family: "Lemon", serif; */
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+:root{
+    --black-vlr:#000;
+    --white-clr:#fff;
+    --dark-green:#224717;
+    --light-green:#7fff57;
+}
+
+main{
+    background: var(--black-vlr);
+}
+
+.left-side, .right-side{
+    width: 50%;
+    height: 100vh;
+}
+
+.left-side{
+    padding-inline: 2rem;
+}
+
+
+.right-side{
+    padding: 1rem 1rem 1rem 0 ;
+}
+
+.profile-image{
+    height: 42vw;
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+}
+
+.profile-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: drop-shadow(0 0 2rem var(--black-vlr));
+}
+
+.right-inner{
+    background: linear-gradient(
+    var(--dark-green), 
+    var(--light-green));
+    height: 100%;
+    border-radius: 5rem 0 0 5rem ;
+    position: relative;
+}
+.right-inner::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    clip-path: circle(150px at left);
+    background: var(--black-vlr);
+}
+
+.navbar{
+    height: 13vh;
+    justify-content: space-between;
+}
+
+.navlist{
+    gap: 3rem;
+}
+
+.logo, .icon, .hamburger{
+    background: var(--light-green);
+    color: var(--black-vlr);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+}
+
+.logo{
+    font-size: 2.5rem;
+    font-family: "Lemon", serif;
+    z-index: 4;
+}
+
+.link{
+    color: var(--white-clr);
+    font-size: .95rem;
+}
+
+.hero{
+    height: calc(100vh - 13vh);
+    padding-left: 2rem;
+}
+
+span{
+    font-size: 1.2rem;
+    letter-spacing: .2rem;
+    color: var(--white-clr);
+    text-transform: uppercase;
+}
+
+h1{
+    font-size:4rem;
+    letter-spacing: .2rem;
+    color: var(--light-green);
+    text-transform: uppercase;
+    font-family: "Lemon", serif;
+    margin-top: .7rem;
+}
+
+p{
+    font-size: .95rem;
+    color: var(--white-clr);
+    line-height: 1.6rem;
+    opacity: .4;
+    max-width: 550px;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+button{
+    font-size: 1rem;
+    color: var(--black-vlr);
+    background: var(--light-green);
+    border: .1rem solid var(--light-green);
+    padding: .7rem 2rem;
+    transition: .3s ease-in-out;
+}
+
+button:hover{
+    background: transparent;
+    color: var(--light-green);
+}
+
+.social-icons{
+    flex-direction: column;
+    gap: 2rem;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -3%;
+}
+
+.icon{
+    font-size: 1.2rem;
+    transition: transform .5s ease-in-out;
+}
+
+.icon:hover{
+    transform: translateX(-30%);
+    box-shadow: 0 0 2rem var(--light-green);
+}
+
+.hamburger{
+    display: none;
+    z-index: 2;
+}
+
+
+
+
+@media screen and (max-width: 700px) {
+    .column{
+        flex-direction: column;
+    }
+
+    .left-side,.right-side{
+        width: 100%;
+        height: 70vh;
+    }
+
+    .right-side{
+        margin-top: 6rem;
+        padding: 0;
+    }
+
+    .hero{
+        padding-left: .5rem;
+    }
+
+    .profile-image{
+        height: 21rem;
+        padding-left: 1rem;
+    }
+
+    .social-icons{
+        left: 5%;
+    }
+
+    .navlist{
+        position: absolute;
+        top: 0;
+        left:0;
+        bottom: 0;
+        width: 18rem;
+        justify-content: center;
+        flex-direction: column;
+        background: var(--light-green);
+        z-index: 3;
+        transform: translateX(-100%);
+        transition: transform .5s ease-in-out;
+    }
+
+    .list-active{
+        transform: translateX(0);
+    }
+
+    .link{
+        font-size: .9rem;
+    }
+
+    h1{
+        font-size: 10vw;
+    }
+
+    .hamburger{
+    display: block;
+    margin-right: 1rem;
+    }
+}
