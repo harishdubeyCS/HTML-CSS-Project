@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allison&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* font-family: "Bricolage Grotesque", sans-serif; */
+    /* font-family: "Allison", cursive; */
+    /* font-family: "Lemon", serif; */
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.main-container{
+    background: black;
+    min-height: 100vh;
+    isolation: isolate;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    max-width:1300px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+header{
+    height: 13vh;
+}
+.hero-section{
+    height: calc(100vh - 13vh);
+}
+.navbar{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navlist{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.logo{
+    font-size: 1.8rem;
+    background: white;
+    font-weight: bold;
+    padding: .7rem 1rem;
+    border-radius: 50%;
+    position: relative;
+    margin-left: 1.06rem;
+}
+.logo::before, .logo::after{
+    content: "";
+    position: absolute;
+    background: white;
+    width: 100%;
+    height: 0.15rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.logo::before{
+    left: 100%;
+}
+.logo::after{
+    right: 100%;
+}
+.link{
+    color: white;
+    font-weight: 540;
+    letter-spacing: .1rem;
+    font-size: 1.01rem;
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+.swiper-slide {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.swiper-slide img {
+    display: block;
+    height: 100%;
+    z-index: 2;
+}
+.img-container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.content::before{
+    content: attr(data-type);
+    color: rgba(255, 255, 255, 0.199);
+    position: absolute;
+    font-weight: bold;
+    right: 90%;
+    bottom: 120%;
+    font-size: 10rem;
+}
+.content::after{
+    content: "Coffee";
+    position: absolute;
+    right: 0;
+    bottom: -5%;
+    color: white;
+    text-transform: uppercase;
+    background: #207518;
+    font-size: 1.7rem;
+    padding: .4rem 1rem;
+    letter-spacing: .3rem;
+    border-radius: 30% 0 30% 0;
+}
+h1{
+    font-family: "Amiri", serif;
+    text-transform: uppercase;
+    font-size: 10rem;
+    color: rgba(255, 255, 255, 0.89);
+}
+span{
+    position: relative;
+    font-family: inherit;
+}
+.glow1, .glow2{
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(150px);
+}
+.glow1{
+    width: 20rem;
+    aspect-ratio: 1;
+    background: linear-gradient(rgba(108, 188, 253, 0.534), rgba(120, 90, 252, 0.562));
+    left: 12%;
+    top: 8%;
+    
+}
+.glow2{
+    width: 28rem;
+    height: 30rem;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(rgba(243, 87, 217, 0.411), rgba(242, 245, 79, 0.473));
+}
+.hamburger{
+    display: none;
+}
+.hamburger i{
+    color: white;
+    position: absolute;
+    right: 10%;
+    z-index: 2;
+}
+
+
+@media screen and (max-width: 720px){
+    .main-container{
+        overflow: hidden;
+    }
+    .content h1{
+        font-size: 4rem;
+    }
+    .swiper-slide img{
+        height: 80%;
+    }
+    .content::before{
+        font-size: 4rem;
+        bottom: 400%;
+        left: -20%;
+    }
+    .content::after{
+        display: none;
+    }
+    .glow1{
+        display: none;
+    }
+    .glow2{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .navlist{
+        position: absolute;
+        top: 0;
+        left:0;
+        bottom: 0;
+        width: 18rem;
+        justify-content: center;
+        flex-direction: column;
+        background: black;
+        z-index: 3;
+        transform: translateX(-100%);
+        transition: transform .5s ease-in-out;
+    }
+
+    .list-active{
+        transform: translateX(0);
+    }
+
+    .hamburger{
+        display: block;
+    }
+    .logo{
+        position: absolute;
+        margin-top: 1rem;
+        left: 10%;
+        font-size: 1rem;
+        z-index: 5;
+    }
+    .logo::after{
+        display: block;
+        width: 70%;
+    }
+    .logo::before{
+        display: block;
+        width: 70%;
+    }
+}
