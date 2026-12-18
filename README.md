@@ -28,6 +28,7 @@ This repository showcases my journey in frontend development through different l
 | 18 | [IPHONE](./IPHONE/) | IPHONE website landing page | HTML, CSS |
 | 19 | [GAMER](./GAMER/) | Gaming website landing page | HTML, CSS |
 | 20 | [PORTFOLIO 2](./PORTFOLIO%202/) | Personal portfolio website | HTML, CSS, JavaScript |
+| 21 | [MODERN COFFEE SWIPER](./MODERN%20COFFEE%20SWIPER/) | Modern coffee website with interactive image slider | HTML, CSS, JavaScript |
 
 ## 🖼️ Project Previews
 
@@ -131,6 +132,12 @@ This repository showcases my journey in frontend development through different l
     <b><a href="./PORTFOLIO%202/">PORTFOLIO 2</a></b><br><br>
     <a href="./PORTFOLIO%202/">
       <img src="./PORTFOLIO%202/preview/preview.png" width="250" alt="Portfolio 2 Preview">
+    </a>
+  </td>
+  <td align="center" width="33%">
+    <b><a href="./MODERN%20COFFEE%20SWIPER/">MODERN COFFEE SWIPER</a></b><br><br>
+    <a href="./MODERN%20COFFEE%20SWIPER/">
+      <img src="./MODERN%20COFFEE%20SWIPER/preview/preview.png" width="250" alt="Modern Coffee Swiper Preview">
     </a>
   </td>
 </tr>
