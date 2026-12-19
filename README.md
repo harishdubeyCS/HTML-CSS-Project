@@ -28,7 +28,8 @@ This repository showcases my journey in frontend development through different l
 | 18 | [IPHONE](./IPHONE/) | IPHONE website landing page | HTML, CSS |
 | 19 | [GAMER](./GAMER/) | Gaming website landing page | HTML, CSS |
 | 20 | [PORTFOLIO 2](./PORTFOLIO%202/) | Personal portfolio website | HTML, CSS, JavaScript |
-| 21 | [MODERN COFFEE SWIPER](./MODERN%20COFFEE%20SWIPER/) | Modern coffee website with interactive image slider | HTML, CSS, JavaScript |
+| 21 | [MODERN COFFEE SWIPER](./MODERN%20COFFEE%20SWIPER/) | Modern coffee website with interactive image slider | HTML, CSS, JavaScript 
+| 22 | [TOUR LANDPAGE](./TOUR%20LANDPAGE/) | Tour Landpage website | HTML, CSS |
 
 ## 🖼️ Project Previews
 
@@ -141,6 +142,14 @@ This repository showcases my journey in frontend development through different l
     </a>
   </td>
 </tr>
+  <tr>
+    <td align="center" width="33%">
+    <b><a href="./TOUR%20LANDPAGE/">TOUR LANDPAGE</a></b><br><br>
+    <a href="./TOUR%20LANDPAGE/">
+      <img src="./TOUR%20LANDPAGE/preview/preview.png" width="250" alt="TOUR LANDPAGE Preview">
+    </a>
+  </td>
+  </tr>
 </table>
 
 ## 🛠️ Technologies Used
