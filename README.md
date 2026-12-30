@@ -1,8 +1,9 @@
+
 # 🌐 HTML & CSS Projects
 
 A collection of frontend projects built using HTML, CSS, and JavaScript while learning and practicing web development.
 
-This repository showcases my journey in frontend development through different landing pages, website layouts, and UI designs.
+This repository showcases my journey in frontend development through different landing pages, website layouts, interactive components, and UI designs.
 
 ## 📂 Projects
 
@@ -24,12 +25,14 @@ This repository showcases my journey in frontend development through different l
 | 14 | [CODING MASTER](./CODING%20MASTER/) | Coding Master landing page | HTML, CSS |
 | 15 | [FOOD HUB](./FOOD%20HUB/) | Food website landing page | HTML, CSS |
 | 16 | [COFFEE](./COFFEE/) | Coffee website landing page | HTML, CSS |
-| 17 | [FURNITURE SWIPER](./FURNITURE%20SWIPER/) | Furniture website with interactive image slider | HTML, CSS, JavaScript|
-| 18 | [IPHONE](./IPHONE/) | IPHONE website landing page | HTML, CSS |
+| 17 | [FURNITURE SWIPER](./FURNITURE%20SWIPER/) | Furniture website with interactive image slider | HTML, CSS, JavaScript |
+| 18 | [IPHONE](./IPHONE/) | iPhone website landing page | HTML, CSS |
 | 19 | [GAMER](./GAMER/) | Gaming website landing page | HTML, CSS |
 | 20 | [PORTFOLIO 2](./PORTFOLIO%202/) | Personal portfolio website | HTML, CSS, JavaScript |
-| 21 | [MODERN COFFEE SWIPER](./MODERN%20COFFEE%20SWIPER/) | Modern coffee website with interactive image slider | HTML, CSS, JavaScript 
-| 22 | [TOUR LANDPAGE](./TOUR%20LANDPAGE/) | Tour Landpage website | HTML, CSS |
+| 21 | [MODERN COFFEE SWIPER](./MODERN%20COFFEE%20SWIPER/) | Modern coffee website with interactive image slider | HTML, CSS, JavaScript |
+| 22 | [TOUR LANDPAGE](./TOUR%20LANDPAGE/) | Tour landing page website | HTML, CSS |
+| 23 | [THE GREAT OUTDOORS](./THE%20GREAT%20OUTDOORS/) | Travel and outdoor adventure landing page | HTML, CSS |
+| 24 | [MAKETING WEBSITE](./MAKETING%20WEBSITE/) | Marketing website landing page | HTML, CSS |
 
 ## 🖼️ Project Previews
 
@@ -105,50 +108,46 @@ This repository showcases my journey in frontend development through different l
     </td>
   </tr>
   <tr>
-   <td align="center" width="33%">
-    <b><a href="./COFFEE/">COFFEE</a></b><br><br>
-    <a href="./COFFEE/">
-      <img src="./COFFEE/preview/preview.png" width="250" alt="Coffee Preview">
-    </a>
-   </td>
-    <td align="center" width="33%">       
-      <b><a href="./FURNITURE%20SWIPER/">FURNITURE SWIPER</a></b><br><br>       
-      <a href="./FURNITURE%20SWIPER/">
-        <img src="./FURNITURE%20SWIPER/preview/preview.png" width="250" alt="Furniture Swiper Preview"></a>     
+    <td align="center" width="33%">
+      <b><a href="./COFFEE/">COFFEE</a></b><br><br>
+      <a href="./COFFEE/"><img src="./COFFEE/preview/preview.png" width="250" alt="Coffee Preview"></a>
     </td>
-    <td align="center" width="33%">       
-      <b><a href="./IPHONE/">IPHONE</a></b><br><br>       
-      <a href="./IPHONE/">
-        <img src="./IPHONE/preview/preview.png" width="250" alt="IPHONE Preview"></a>     
+    <td align="center" width="33%">
+      <b><a href="./FURNITURE%20SWIPER/">FURNITURE SWIPER</a></b><br><br>
+      <a href="./FURNITURE%20SWIPER/"><img src="./FURNITURE%20SWIPER/preview/preview.png" width="250" alt="Furniture Swiper Preview"></a>
     </td>
-    </tr>
-  <tr>
-  <td align="center" width="33%">
-    <b><a href="./GAMER/">GAMER</a></b><br><br>
-    <a href="./GAMER/">
-      <img src="./GAMER/preview/preview.png" width="250" alt="GAMER Preview">
-    </a>
-  </td>
-  <td align="center" width="33%">
-    <b><a href="./PORTFOLIO%202/">PORTFOLIO 2</a></b><br><br>
-    <a href="./PORTFOLIO%202/">
-      <img src="./PORTFOLIO%202/preview/preview.png" width="250" alt="Portfolio 2 Preview">
-    </a>
-  </td>
-  <td align="center" width="33%">
-    <b><a href="./MODERN%20COFFEE%20SWIPER/">MODERN COFFEE SWIPER</a></b><br><br>
-    <a href="./MODERN%20COFFEE%20SWIPER/">
-      <img src="./MODERN%20COFFEE%20SWIPER/preview/preview.png" width="250" alt="Modern Coffee Swiper Preview">
-    </a>
-  </td>
-</tr>
+    <td align="center" width="33%">
+      <b><a href="./IPHONE/">IPHONE</a></b><br><br>
+      <a href="./IPHONE/"><img src="./IPHONE/preview/preview.png" width="250" alt="IPHONE Preview"></a>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="33%">
-    <b><a href="./TOUR%20LANDPAGE/">TOUR LANDPAGE</a></b><br><br>
-    <a href="./TOUR%20LANDPAGE/">
-      <img src="./TOUR%20LANDPAGE/preview/preview.png" width="250" alt="TOUR LANDPAGE Preview">
-    </a>
-  </td>
+      <b><a href="./GAMER/">GAMER</a></b><br><br>
+      <a href="./GAMER/"><img src="./GAMER/preview/preview.png" width="250" alt="GAMER Preview"></a>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="./PORTFOLIO%202/">PORTFOLIO 2</a></b><br><br>
+      <a href="./PORTFOLIO%202/"><img src="./PORTFOLIO%202/preview/preview.png" width="250" alt="Portfolio 2 Preview"></a>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="./MODERN%20COFFEE%20SWIPER/">MODERN COFFEE SWIPER</a></b><br><br>
+      <a href="./MODERN%20COFFEE%20SWIPER/"><img src="./MODERN%20COFFEE%20SWIPER/preview/preview.png" width="250" alt="Modern Coffee Swiper Preview"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <b><a href="./TOUR%20LANDPAGE/">TOUR LANDPAGE</a></b><br><br>
+      <a href="./TOUR%20LANDPAGE/"><img src="./TOUR%20LANDPAGE/preview/preview.png" width="250" alt="Tour Landpage Preview"></a>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="./THE%20GREAT%20OUTDOORS/">THE GREAT OUTDOORS</a></b><br><br>
+      <a href="./THE%20GREAT%20OUTDOORS/"><img src="./THE%20GREAT%20OUTDOORS/preview/preview.png" width="250" alt="The Great Outdoors Preview"></a>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="./MAKETING%20WEBSITE/">MAKETING WEBSITE</a></b><br><br>
+      <a href="./MAKETING%20WEBSITE/"><img src="./MAKETING%20WEBSITE/preview/preview.png" width="250" alt="Marketing Website Preview"></a>
+    </td>
   </tr>
 </table>
 
