@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allison&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* font-family: "Bricolage Grotesque", sans-serif; */
+    /* font-family: "Allison", cursive; */
+    /* font-family: "Lemon", serif; */
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.web-container{
+    background: #122908;
+    min-height: 100vh;
+    padding-inline: 7rem;
+}
+
+.navbar{
+    height: 13vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    color: white;
+    background: #122908;
+    padding-inline: .3rem 1rem;
+    z-index: 5;
+}
+
+.navlist{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.navlist .navlinks{
+    color: white;
+}
+
+.navlist .nav-btn{
+    background: #a0c989;
+    border: .1rem solid #a0c989;
+    padding: .6rem 1.3rem;
+    color: black;
+    transition: .5s ease-in-out;
+}
+
+.navlist .nav-btn:hover{
+    background: transparent;
+    color: white;
+}
+
+.hero{
+    height: calc(100vh - 13vh);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.content{
+    flex: 1;
+    padding-top: 6rem;
+    flex-basis: 400px;
+}
+
+.container{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.container span{
+    color: white;
+    font-size: 2rem;
+}
+
+.content h1{
+    font-size: 6vw;
+    color: white;
+    line-height: 7.5vw;
+    margin-bottom: 1.3rem;
+}
+
+.image-part{
+    flex: 1;
+    position: relative;
+    margin-bottom: 1rem;
+    flex-basis: 400px;
+}
+
+.input-box{
+    background: gold;
+    max-width: 400px;
+    height: 10vh;
+    display: flex;
+    margin-top: 1.3rem;
+}
+
+.image-container{
+    height: 32rem;
+    aspect-ratio: 1;
+    margin: auto;
+}
+
+.image-container img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+.glass-container{
+    background: rgba(255, 255, 255, 0.123);
+    backdrop-filter: blur(20px);
+    width: 100%;
+    height: 6rem;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    gap: 2rem;
+}
+
+.glass-container p{
+    color: white;
+}
+
+.container .icon{
+    background: #a0c989;
+    width: 45px;
+    aspect-ratio: 1;
+    color: black;
+    border-radius: 5rem;
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 45px;
+    transition: .5s ease-in-out;
+}
+
+.container .icon:hover{
+    background: #122908;
+    color: white;
+    transform: translateY(-30%);
+}
+
+input[type='text']{
+    flex: 1;
+    font-size: 1rem;
+    padding-left: 2rem;
+    border: none;
+}
+
+input[type='submit']{
+    border: none;
+    width: 5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    background: #a0c989;
+}
+
+.hamburger{
+    display: none;
+    color: white;
+    font-size: 1.6rem;
+}
+
+
+@media screen and (max-width: 1000px) {
+    .web-container{
+        padding-inline: 3rem;
+    }
+
+    .content h1{
+        font-size: 7vw;
+    }
+}
+
+
+@media screen and (max-width: 880px) {
+    .web-container{
+        padding-inline: 2rem;
+    }
+
+    .navbar .navlist{
+        flex-direction: column;
+        background: #a0c989;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        top: 0;
+        justify-content: center;
+        width: 15rem;
+        z-index: 4;
+        left: 100%;
+        transition: .5s ease-in-out;
+    }
+
+    .navbar .navlist-active{
+        left: 0;
+    }
+
+    .navlist .navlinks{
+        color: #122908;
+    }
+
+    .navlist .nav-btn{
+        background: #122908;
+        color: white;
+        border-color: #122908;
+    }
+
+    .navlist .nav-btn:hover{
+        color: #122908;
+    }
+
+    .hero{
+        gap: 3rem;
+    }
+
+    .image-container{
+        width: 27rem;
+    }
+
+    .input-box{
+        height: 4rem;
+    }
+
+    .hamburger{
+        display: block;
+    }
+}
