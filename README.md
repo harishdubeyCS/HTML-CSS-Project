@@ -145,8 +145,8 @@ This repository showcases my journey in frontend development through different l
       <a href="./THE%20GREAT%20OUTDOORS/"><img src="./THE%20GREAT%20OUTDOORS/preview/preview.png" width="250" alt="The Great Outdoors Preview"></a>
     </td>
     <td align="center" width="33%">
-      <b><a href="./MAKETING%20WEBSITE/">MAKETING WEBSITE</a></b><br><br>
-      <a href="./MAKETING%20WEBSITE/"><img src="./MAKETING%20WEBSITE/preview/preview.png" width="250" alt="Marketing Website Preview"></a>
+      <b><a href="./MARKETING%20WEBSITE/">MAKETING WEBSITE</a></b><br><br>
+      <a href="./MARKETING%20WEBSITE/"><img src="./MARKETING%20WEBSITE/preview/preview.png" width="250" alt="Marketing Website Preview"></a>
     </td>
   </tr>
 </table>
